@@ -1,0 +1,15 @@
+# app-ads.txt
+# https://iabtechlab.com/app-ads-txt/
+#
+# This file identifies the authorized digital sellers for InsureProof.
+#
+# Format:
+# field 1: domain.com (ad system domain)
+# field 2: pub-XXXXXXXXXXXXXXXX (your publisher ID)
+# field 3: DIRECT or RESELLER
+# field 4: Tag-ID from your ads.txt account
+#
+# For more information, visit: https://support.google.com/admob/answer/10080260
+
+# Google AdMob
+google.com, pub-7725989747808511, DIRECT, f08c47fec0942fa0
