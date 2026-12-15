@@ -9,7 +9,8 @@ insureproof-app/
 ├── index.html          ← Landing page
 ├── privacy-policy.html ← Privacy policy (required for Play Store)
 ├── terms-of-use.html   ← Terms & conditions
-├── app-ads.txt         ← AdMob verification
+├── trader-status.html  ← Trader status (DSA / Play Console transparency)
+├── app-ads.txt         ← AdMob verification (served at root via Netlify)
 ├── .nojekyll           ← Prevents caching issues
 └── README.md           ← Repository documentation
 ```
